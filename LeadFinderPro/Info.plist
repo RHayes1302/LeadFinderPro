@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>    &lt;string&gt;fb-messenger&lt;/string&gt;
+</string>
+		<string>    &lt;string&gt;fb&lt;/string&gt;
+</string>
+		<string> &lt;string&gt;instagram&lt;/string&gt;</string>
+		<string>    &lt;string&gt;linkedin&lt;/string&gt;
+</string>
+		<string>    &lt;string&gt;twitter&lt;/string&gt;
+</string>
+		<string>    &lt;string&gt;tiktok&lt;/string&gt;
+</string>
+	</array>
+</dict>
+</plist>
